@@ -292,14 +292,15 @@ section {
     background: var(--bg-light);
 }
 
-.project-image-placeholder {
+.project-image img {
     width: 100%;
     height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
 }
 
-.project-image-placeholder svg {
-    width: 100%;
-    height: 100%;
+.project-card:hover .project-image img {
+    transform: scale(1.05);
 }
 
 .project-content {
@@ -358,6 +359,19 @@ section {
 }
 
 /* Contact Section */
+#contact {
+    background-color: #1a202c;
+    color: white;
+}
+
+#contact .section-title {
+    color: white;
+}
+
+#contact .section-subtitle {
+    color: rgba(255, 255, 255, 0.8);
+}
+
 .contact-wrapper {
     display: grid;
     grid-template-columns: 1fr 1.5fr;
@@ -398,11 +412,11 @@ section {
 .contact-item h3 {
     font-size: 1.1rem;
     margin-bottom: 0.5rem;
-    color: var(--text-dark);
+    color: white;
 }
 
 .contact-item p {
-    color: var(--text-light);
+    color: rgba(255, 255, 255, 0.8);
 }
 
 .contact-form {
@@ -420,7 +434,7 @@ section {
     display: block;
     margin-bottom: 0.5rem;
     font-weight: 500;
-    color: var(--text-dark);
+    color: white;
 }
 
 .form-group input,
